@@ -667,5 +667,9 @@ async def get_subscribed_pulses(modified_since: Optional[str] = None, author_nam
 mcp.list_resources = lambda: []
 mcp.list_prompts = lambda: []
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the OTX MCP server."""
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()

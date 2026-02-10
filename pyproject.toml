@@ -1,0 +1,23 @@
+[project]
+name = "iflow-mcp_mrwadams-otx-mcp"
+version = "0.1.0"
+description = "A Model Context Protocol (MCP) server for AlienVault OTX (Open Threat Exchange)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "OTXv2>=1.5.12",
+    "python-dotenv>=1.0.0",
+    "psutil>=6.0.0",
+    "anyio>=4.0.0",
+]
+
+[project.scripts]
+otx-mcp = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main"]
